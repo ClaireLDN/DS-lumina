@@ -30,3 +30,5 @@ GitHub: https://github.com/ClaireLDN/DS-lumina (private)
 - Logo and photos are placeholders; legal wording needs client confirmation
 - Library not yet published in Figma, so Code Connect mappings are not done
 - Push to GitHub is done by Claire (no GitHub login on this machine)
+
+- Checkpoint 3 (navigation and feedback) built: Segmented control, Tabs, Breadcrumb, Pagination, Alert, Toast, Skeleton, Empty state, Spinner story, Header, Bottom bar, Footer, Modal, Bottom sheet. Typecheck and build-storybook pass; not yet compared visually with Figma.
