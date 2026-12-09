@@ -29,6 +29,8 @@ ${mode('desktop')}
   --color-*: initial;
 ${semantic.join('\n')}
 ${leaves(T.energy).map(([, t]) => `  ${t.$extensions.css.replace('--energy', '--color-energy')}: var(${t.$extensions.css});`).join('\n')}
+  --shadow-*: initial;
+${leaves(T.shadow).map(([, t]) => `  ${t.$extensions.css}: ${t.$value};`).join('\n')}
   --radius-*: initial;
 ${leaves(T.dimensions.radius).map(([, t]) => `  ${t.$extensions.css}: ${t.$value};`).join('\n')}
 }

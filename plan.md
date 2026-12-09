@@ -21,6 +21,10 @@ GitHub: https://github.com/ClaireLDN/DS-lumina (private)
 3. Navigation and feedback (14): Segmented control, Header, Bottom bar, Footer, Tabs, Breadcrumb, Pagination, Modal, Bottom sheet, Alert, Toast, Spinner, Skeleton, Empty state
 4. Real estate (16): Property card, Photo gallery, Price block, Key facts, DPE label, GES label, Energy badge, Map pin, Map card, Filter panel, Contact form, Date picker, Saved search, Avatar (+ Day cell, Tab item helpers)
 
+## Status
+- Checkpoint 1 (tokens): done
+- Checkpoint 2 (controls): done, 15 components + Spinner helper; not yet compared visually with Figma (no browser on the build machine)
+
 ## Known gaps
 - DPE and GES colours not verified against the official charter
 - Logo and photos are placeholders; legal wording needs client confirmation

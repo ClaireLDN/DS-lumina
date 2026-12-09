@@ -10,8 +10,19 @@
 
 @layer base {
   body { font-family: var(--font-body); color: var(--color-text-default); background: var(--color-bg-page); }
-  :focus-visible { outline: none; box-shadow: 0 0 0 4px var(--color-border-focus), 0 0 0 2px var(--color-bg-page); }
+  :focus-visible { outline: none; }
 }
+
+/* State variants: real pseudo-classes plus data-preview-state so Storybook can show every state. */
+@custom-variant hov (&:is(:hover, [data-preview-state='hover']));
+@custom-variant foc (&:is(:focus-visible, [data-preview-state='focus']));
+@custom-variant foc-within (&:is(:focus-within, [data-preview-state='focus']));
+@custom-variant pressed (&:is(:active, [data-preview-state='pressed']));
+
+/* Focus ring from Figma: 2px page-colour gap inside a 4px focus ring. */
+@utility focus-ring { box-shadow: 0 0 0 2px var(--color-bg-page), 0 0 0 4px var(--color-border-focus); }
+/* Inner 2px ring for outlined controls (Figma: stroke border/focus, 2px). */
+@utility focus-inset { box-shadow: inset 0 0 0 1px var(--color-border-focus); border-color: var(--color-border-focus); }
 
 /* Text styles from Figma (responsive sizes come from tokens). */
 @utility type-display { font-family: var(--font-heading); font-weight: 400; font-size: var(--type-display-size); line-height: var(--type-display-line-height); }
@@ -28,3 +39,18 @@
 @utility type-caption { font-family: var(--font-body); font-weight: 400; font-size: var(--type-caption-size); line-height: var(--type-caption-line-height); }
 @utility type-price-lg { font-family: var(--font-body); font-weight: 700; font-size: var(--type-h2-size); line-height: var(--type-h2-line-height); }
 @utility type-price { font-family: var(--font-body); font-weight: 700; font-size: var(--type-h3-size); line-height: var(--type-h3-line-height); }
+
+/* Range slider thumbs (two overlaid native inputs; only the thumbs receive pointer events). */
+.range-input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; background: transparent; appearance: none; pointer-events: none; outline: none; }
+.range-input::-webkit-slider-thumb { appearance: none; box-sizing: border-box; width: 24px; height: 24px; border-radius: 9999px; background: var(--color-bg-page); border: 2px solid var(--thumb-border, var(--color-border-primary)); pointer-events: auto; cursor: grab; }
+.range-input::-moz-range-thumb { box-sizing: border-box; width: 24px; height: 24px; border-radius: 9999px; background: var(--color-bg-page); border: 2px solid var(--thumb-border, var(--color-border-primary)); pointer-events: auto; cursor: grab; }
+.range[data-error] { --thumb-border: var(--color-border-error); }
+.range[data-disabled] { --thumb-border: var(--color-border-default); }
+.range[data-disabled] .range-input::-webkit-slider-thumb { background: var(--color-bg-disabled); cursor: not-allowed; }
+.range[data-disabled] .range-input::-moz-range-thumb { background: var(--color-bg-disabled); cursor: not-allowed; }
+.range:not([data-disabled]) .range-input:hover::-webkit-slider-thumb, .range[data-preview-state='hover'] .range-input::-webkit-slider-thumb { background: var(--color-bg-primary-subtle); }
+.range:not([data-disabled]) .range-input:hover::-moz-range-thumb, .range[data-preview-state='hover'] .range-input::-moz-range-thumb { background: var(--color-bg-primary-subtle); }
+.range:not([data-disabled]) .range-input:focus-visible::-webkit-slider-thumb, .range[data-preview-state='focus'] .range-input:last-of-type::-webkit-slider-thumb { box-shadow: 0 0 0 2px var(--color-bg-page), 0 0 0 4px var(--color-border-focus); }
+.range:not([data-disabled]) .range-input:focus-visible::-moz-range-thumb, .range[data-preview-state='focus'] .range-input:last-of-type::-moz-range-thumb { box-shadow: 0 0 0 2px var(--color-bg-page), 0 0 0 4px var(--color-border-focus); }
+.range:not([data-disabled]) .range-input:active::-webkit-slider-thumb, .range[data-preview-state='pressed'] .range-input:last-of-type::-webkit-slider-thumb { background: var(--color-bg-primary); box-shadow: 0 0 0 8px var(--color-bg-primary-subtle); cursor: grabbing; }
+.range:not([data-disabled]) .range-input:active::-moz-range-thumb, .range[data-preview-state='pressed'] .range-input:last-of-type::-moz-range-thumb { background: var(--color-bg-primary); box-shadow: 0 0 0 8px var(--color-bg-primary-subtle); cursor: grabbing; }
