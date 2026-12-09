@@ -1,0 +1,33 @@
+{
+  "name": "lumina-ui",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Lumina UI: React component library for a French real estate web app, built from the Figma design system.",
+  "type": "module",
+  "scripts": {
+    "tokens": "node scripts/build-tokens.mjs",
+    "storybook": "npm run tokens && storybook dev -p 6006",
+    "build-storybook": "npm run tokens && storybook build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/bodoni-moda": "^5.3.1",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@material-symbols/svg-400": "^0.50.0",
+    "@storybook/addon-a11y": "^11.0.3",
+    "@storybook/addon-docs": "^11.0.3",
+    "@storybook/react-vite": "^11.0.3",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "storybook": "^11.0.3",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}

@@ -1,0 +1,30 @@
+@import '@fontsource-variable/manrope';
+@import '@fontsource-variable/bodoni-moda';
+@import 'tailwindcss';
+@import './tokens.css';
+
+@theme {
+  --font-heading: 'Bodoni Moda Variable', serif;
+  --font-body: 'Manrope Variable', sans-serif;
+}
+
+@layer base {
+  body { font-family: var(--font-body); color: var(--color-text-default); background: var(--color-bg-page); }
+  :focus-visible { outline: none; box-shadow: 0 0 0 4px var(--color-border-focus), 0 0 0 2px var(--color-bg-page); }
+}
+
+/* Text styles from Figma (responsive sizes come from tokens). */
+@utility type-display { font-family: var(--font-heading); font-weight: 400; font-size: var(--type-display-size); line-height: var(--type-display-line-height); }
+@utility type-h1 { font-family: var(--font-heading); font-weight: 400; font-size: var(--type-h1-size); line-height: var(--type-h1-line-height); }
+@utility type-h2 { font-family: var(--font-heading); font-weight: 400; font-size: var(--type-h2-size); line-height: var(--type-h2-line-height); }
+@utility type-h3 { font-family: var(--font-heading); font-weight: 500; font-size: var(--type-h3-size); line-height: var(--type-h3-line-height); }
+@utility type-title { font-family: var(--font-body); font-weight: 600; font-size: var(--type-title-size); line-height: var(--type-title-line-height); }
+@utility type-body-lg { font-family: var(--font-body); font-weight: 400; font-size: var(--type-body-lg-size); line-height: var(--type-body-lg-line-height); }
+@utility type-body { font-family: var(--font-body); font-weight: 400; font-size: var(--type-body-size); line-height: var(--type-body-line-height); }
+@utility type-body-strong { font-family: var(--font-body); font-weight: 600; font-size: var(--type-body-size); line-height: var(--type-body-line-height); }
+@utility type-body-sm { font-family: var(--font-body); font-weight: 400; font-size: var(--type-body-sm-size); line-height: var(--type-body-sm-line-height); }
+@utility type-label-lg { font-family: var(--font-body); font-weight: 600; font-size: var(--type-label-lg-size); line-height: var(--type-label-lg-line-height); }
+@utility type-label { font-family: var(--font-body); font-weight: 600; font-size: var(--type-label-size); line-height: var(--type-label-line-height); }
+@utility type-caption { font-family: var(--font-body); font-weight: 400; font-size: var(--type-caption-size); line-height: var(--type-caption-line-height); }
+@utility type-price-lg { font-family: var(--font-body); font-weight: 700; font-size: var(--type-h2-size); line-height: var(--type-h2-line-height); }
+@utility type-price { font-family: var(--font-body); font-weight: 700; font-size: var(--type-h3-size); line-height: var(--type-h3-line-height); }
