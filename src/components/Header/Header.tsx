@@ -1,5 +1,6 @@
 import { Icon } from '../Icon/Icon';
 import { Button } from '../Button/Button';
+import { Logo } from '../Logo/Logo';
 import { cn } from '../../lib/cn';
 
 export interface HeaderProps {
@@ -16,7 +17,7 @@ export function Header({ device = 'desktop', links = defaultLinks, className }: 
   const mobile = device === 'mobile';
   return (
     <header className={cn('flex items-center justify-between border-b border-border-default bg-bg-page', mobile ? 'h-16 px-4' : 'h-20 px-20', className)}>
-      <a href="#" className="type-h3 rounded-sm text-text-default outline-none focus-visible:focus-ring">Logo</a>
+      <a href="#" aria-label="MONIMMO, accueil" className="rounded-sm outline-none focus-visible:focus-ring"><Logo /></a>
       {mobile ? (
         <button type="button" aria-label="Ouvrir le menu" className={iconBtn}><Icon name="menu" /></button>
       ) : (

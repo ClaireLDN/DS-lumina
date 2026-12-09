@@ -8,7 +8,7 @@ GitHub: https://github.com/ClaireLDN/DS-lumina (private)
 ## Decisions
 - Stack: React + TypeScript + Vite + Tailwind CSS v4 + Storybook. No shadcn/ui for now (assumption; revisit for select, dialog, date picker).
 - Light mode only. Dark mode deferred.
-- Fonts: Bodoni Moda (headlines), Manrope (body, labels). Prices use Manrope Bold (type-price, type-price-lg).
+- Fonts: DM Serif Display (headlines, Regular 400 only, self-hosted in src/assets/fonts), Manrope (body, labels). Prices use Manrope Bold (type-price, type-price-lg).
 - Icons: Material Symbols Outlined (36 icons used in Figma).
 - Tokens: Figma variables exported to `tokens/tokens.json`; `npm run tokens` builds `src/styles/tokens.css` (CSS variables with the Figma web names, e.g. `--color-bg-primary`).
 - Breakpoints 390 / 768 / 1440 (4 / 8 / 12 columns). Responsive tokens switch with media queries (mobile first).
