@@ -18,6 +18,7 @@ export * from './components/SegmentedControl/SegmentedControl';
 export * from './components/Tabs/Tabs';
 export * from './components/Breadcrumb/Breadcrumb';
 export * from './components/Pagination/Pagination';
+export * from './components/Logo/Logo';
 export * from './components/Alert/Alert';
 export * from './components/Toast/Toast';
 export * from './components/Skeleton/Skeleton';

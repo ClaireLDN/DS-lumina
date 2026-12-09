@@ -18,6 +18,7 @@ import { KeyFacts } from '../components/KeyFacts/KeyFacts';
 import { EnergyLabel } from '../components/EnergyLabel/EnergyLabel';
 import { ContactForm } from '../components/ContactForm/ContactForm';
 import { Link } from '../components/Link/Link';
+import { Checkbox } from '../components/Checkbox/Checkbox';
 
 const meta: Meta = { title: 'Exemples/Pages', parameters: { layout: 'fullscreen' } };
 export default meta;
@@ -126,8 +127,55 @@ const Listing = () => (
   </div>
 );
 
+const LoginForm = (_props: { mobile?: boolean }) => (
+  <form className="flex w-full flex-col gap-6" onSubmit={(e) => e.preventDefault()}>
+    <div className="flex flex-col gap-2">
+      <h1 className="type-h1 text-text-default">Connexion</h1>
+      <p className="type-body text-text-muted">Heureux de vous revoir. Connectez-vous pour retrouver vos favoris et vos alertes.</p>
+    </div>
+    <div className="flex flex-col gap-4">
+      <TextField label="Adresse e-mail" icon="mail" type="email" autoComplete="email" placeholder="nom@exemple.fr" />
+      <TextField label="Mot de passe" icon="visibility" type="password" autoComplete="current-password" placeholder="Saisissez votre mot de passe" />
+    </div>
+    <div className="flex items-center justify-between gap-4">
+      <Checkbox label="Se souvenir de moi" />
+      <Link href="#">Mot de passe oublié ?</Link>
+    </div>
+    <Button size="lg" type="submit" className="w-full">Se connecter</Button>
+    <div className="flex items-center gap-4 text-text-muted" role="separator"><span className="h-px flex-1 bg-border-default" /><span className="type-body-sm">ou</span><span className="h-px flex-1 bg-border-default" /></div>
+    <Button size="lg" variant="outlined" type="button" className="w-full">Continuer avec Google</Button>
+    <p className="type-body flex items-center justify-center gap-1 text-text-muted">Pas encore de compte ?<Link href="#">Créer un compte</Link></p>
+  </form>
+);
+
+const LoginDesktop = () => (
+  <div className="bg-bg-page">
+    <Header device="desktop" />
+    <main className="flex min-h-[760px]">
+      <section aria-label="Présentation" className="flex flex-1 flex-col justify-end gap-6 bg-bg-primary-faint p-16">
+        <div className="h-[300px] rounded-xl bg-bg-muted" role="img" aria-label="Photo d’illustration (à venir)" />
+        <h2 className="type-h1 text-text-default">Votre prochain chez-vous commence ici.</h2>
+        <p className="type-body-lg text-text-muted">Retrouvez vos favoris, vos recherches enregistrées et vos alertes sur tous vos appareils.</p>
+      </section>
+      <section className="flex flex-1 items-center justify-center p-16"><div className="w-[440px]"><LoginForm /></div></section>
+    </main>
+    <Footer device="desktop" />
+  </div>
+);
+
+const LoginMobile = () => (
+  <div className="bg-bg-page">
+    <Header device="mobile" />
+    <main className="px-4 pb-12 pt-8"><LoginForm mobile /></main>
+    <Footer device="mobile" />
+  </div>
+);
+
+
 export const CompteDesktop: Story = { render: () => <AccountDesktop /> };
 export const CompteMobile: Story = { render: () => <AccountMobile />, globals: { viewport: { value: 'mobile' } } };
 export const ResultatsDesktop: Story = { render: () => <ResultsDesktop /> };
 export const ResultatsMobile: Story = { render: () => <ResultsMobile />, globals: { viewport: { value: 'mobile' } } };
 export const FicheAnnonce: Story = { render: () => <Listing /> };
+export const ConnexionDesktop: Story = { render: () => <LoginDesktop /> };
+export const ConnexionMobile: Story = { render: () => <LoginMobile />, globals: { viewport: { value: 'mobile' } } };

@@ -5,7 +5,7 @@ Source of truth is the Figma file (https://www.figma.com/design/Ee7RJUbUMxityBpc
 ## Rules
 - Never hard-code colours, sizes or radii. Use tokens: semantic colour utilities (`bg-bg-primary`, `text-text-default`, `border-border-strong`, `text-text-error`), `rounded-md`, and CSS variables (`var(--size-control-md)`, `var(--space-16)`).
 - Tailwind default spacing matches the Figma space tokens (space/16 = `p-4`, space/8 = `p-2`, space/24 = `p-6`).
-- Text styles are utilities in `src/styles/index.css`: `type-h1`, `type-body`, `type-label`, `type-price`, etc. Headlines use Bodoni Moda; everything else Manrope; prices Manrope Bold.
+- Text styles are utilities in `src/styles/index.css`: `type-h1`, `type-body`, `type-label`, `type-price`, etc. Headlines use DM Serif Display (Regular 400 only, self-hosted); everything else Manrope; prices Manrope Bold.
 - Tailwind only sees complete class names. Never build class names with template strings (`type-${x}`): use lookup objects.
 - Tokens are generated: edit `tokens/tokens.json`, then `npm run tokens`. Never edit `src/styles/tokens.css`.
 - Component props mirror Figma variant names in camelCase, except Figma "Style" which is `variant` (React reserves `style`). Interaction states (hover, focus, pressed) are real CSS states, written with the custom variants `hov:`, `foc:`, `foc-within:`, `pressed:` (see index.css). Each component takes a documentation-only `previewState` prop (sets `data-preview-state`) so stories can show every state.
