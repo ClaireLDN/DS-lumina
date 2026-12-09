@@ -32,3 +32,6 @@ GitHub: https://github.com/ClaireLDN/DS-lumina (private)
 - Push to GitHub is done by Claire (no GitHub login on this machine)
 
 - Checkpoint 3 (navigation and feedback) built: Segmented control, Tabs, Breadcrumb, Pagination, Alert, Toast, Skeleton, Empty state, Spinner story, Header, Bottom bar, Footer, Modal, Bottom sheet. Typecheck and build-storybook pass; not yet compared visually with Figma.
+
+- Checkpoint 4 (real estate) built: Property card, Photo gallery, Price block, Key facts, DPE/GES label, Energy badge, Map pin, Map card, Filter panel, Contact form, Date picker + Day cell, Saved search, Avatar. Stories "Exemples/Pages": Compte desktop/mobile (from Figma), Resultats desktop/mobile and Fiche annonce (composed from components, layout approximated, not compared with Figma).
+- Known gaps: visuals not compared with Figma (no browser here); DPE/GES colours unverified vs official charter; map is not implemented (pins/cards only); Code Connect needs a published Figma library.
