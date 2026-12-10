@@ -8,6 +8,20 @@ reusable components.
 
 ## How it was made
 
+### Step by step
+
+| Step | What I did | Tools |
+| :---: | --- | --- |
+| **01** | Set the visual direction from a moodboard | ![Stitch](https://img.shields.io/badge/Stitch-4285F4?style=for-the-badge&logo=google&logoColor=white) |
+| **02** | Built the design system in Figma | ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) |
+| **03** | Designed the desktop and mobile pages | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) |
+| **04** | Checked accessibility | ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white) |
+| **05** | Published the design system | ![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) |
+| **06** | Added a new font and a new logo | ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) |
+| **07** | Shipped the update through a branch | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) |
+
+### Under the hood
+
 - **Design in Figma**: I defined the foundations (colours, typography,
   spacing, radii) and designed the core components with all their
   variants and states. Figma is the source of truth.
