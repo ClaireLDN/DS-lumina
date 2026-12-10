@@ -1,0 +1,32 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+import { Logo } from '../components/Logo/Logo';
+
+<Meta title="Bienvenue" />
+
+<div className="sb-unstyled rounded-xl bg-bg-primary-subtle p-8">
+  <Logo />
+  <p className="type-display mt-6 text-text-default">Lumina</p>
+  <p className="type-body-lg mt-2 text-text-default">Le design system de <b>MONIMMO</b>, un site immobilier.</p>
+</div>
+
+## Ce que contient ce Storybook
+
+Lumina rassemble les fondations et les composants de MONIMMO, conçus dans Figma et codés en React. Chaque composant est montré avec toutes ses variantes et tous ses états.
+
+- **Foundations** : tokens (couleurs, typographie, espacements) et icônes
+- **Controls** : boutons, champs, sélecteurs, curseur, barre de recherche
+- **Navigation et retours** : header, footer, onglets, modales, alertes, toasts
+- **Immobilier** : carte annonce, étiquettes DPE et GES, bloc prix, filtres, pins de carte
+- **Exemples** : pages desktop et mobile construites avec les composants
+
+Accessibilité : navigation au clavier, focus visible, noms accessibles et contrastes AA. L'onglet « Accessibility » vérifie chaque composant.
+
+## Liens
+
+<div className="mt-4 flex flex-wrap gap-2">
+  <a href="https://clairevibecode.netlify.app/lumina/" target="_blank" rel="noopener">Le processus de création du design system ↗</a>
+  <span aria-hidden="true">·</span>
+  <a href="https://github.com/ClaireLDN/DS-lumina" target="_blank" rel="noopener">Le code sur GitHub ↗</a>
+</div>
+
+<p className="type-body mt-8 text-text-default">Conçu par Claire Pons, Product Designer.</p>
