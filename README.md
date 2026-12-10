@@ -52,8 +52,10 @@ npm run storybook
 
 ## Links
 
-- **Full design process**: [clairevibecode.netlify.app/lumina](https://clairevibecode.netlify.app/lumina/)
-- **Live Storybook**: [clairevibecode.netlify.app/lumina/storybook](https://clairevibecode.netlify.app/lumina/storybook/)
+<p>
+  <a href="https://clairevibecode.netlify.app/lumina/"><img alt="See the design process website" src="https://img.shields.io/badge/See_the_design_process-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://clairevibecode.netlify.app/lumina/storybook/"><img alt="Open the live Storybook" src="https://img.shields.io/badge/Live_Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white"></a>
+</p>
 
 ---
 
