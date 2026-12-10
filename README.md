@@ -10,15 +10,10 @@ reusable components.
 
 ### Step by step
 
-| Step | What I did | Tools |
-| :---: | --- | --- |
-| **01** | Set the visual direction from a moodboard | ![Stitch](https://img.shields.io/badge/Stitch-4285F4?style=for-the-badge&logo=google&logoColor=white) |
-| **02** | Built the design system in Figma | ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) |
-| **03** | Designed the desktop and mobile pages | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) |
-| **04** | Checked accessibility | ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white) |
-| **05** | Published the design system | ![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) |
-| **06** | Added a new font and a new logo | ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) |
-| **07** | Shipped the update through a branch | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) |
+| **01** → | **02** → | **03** → | **04** → | **05** → | **06** → | **07** |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Visual direction from a moodboard | Design system in Figma | Desktop and mobile pages | Accessibility check | Design system published | New font and new logo | Update shipped through a branch |
+| ![Stitch](https://img.shields.io/badge/Stitch-4285F4?style=flat&logo=google&logoColor=white) | ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white)<br>![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white) | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white) | ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white) | ![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat&logo=storybook&logoColor=white)<br>![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) | ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white)<br>![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white) | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) |
 
 ### Under the hood
 
