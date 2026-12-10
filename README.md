@@ -4,6 +4,8 @@ Lumina is the design system behind **MONIMMO**, a real-estate website.
 It gives the product a clean, minimal look and a consistent set of
 reusable components.
 
+**→ [See the full design process](https://clairevibecode.netlify.app/lumina/)**
+
 ![Lumina design system overview: colours, typography, buttons, fields, selection, badges, listing card and navigation](docs/lumina-overview.png)
 
 ## How it was made
@@ -44,6 +46,10 @@ reusable components.
 npm install
 npm run storybook
 ```
+
+## Links
+
+- **Full design process**: [clairevibecode.netlify.app/lumina](https://clairevibecode.netlify.app/lumina/)
 
 ---
 
