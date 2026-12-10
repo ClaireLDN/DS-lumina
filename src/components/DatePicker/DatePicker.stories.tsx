@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { DatePicker, DayCell, type DayState } from './DatePicker';
 import { StateGrid } from '../../lib/StateGrid';
 
-const meta: Meta<typeof DatePicker> = { title: 'Immobilier/Date picker', component: DatePicker, tags: ['autodocs'], parameters: { layout: 'padded' }, args: { today: 9, minDay: 9, defaultValue: 16 } };
+const meta: Meta<typeof DatePicker> = { title: 'Controls/Date picker', component: DatePicker, tags: ['autodocs'], parameters: { layout: 'padded' }, args: { today: 9, minDay: 9, defaultValue: 16 } };
 export default meta;
 type Story = StoryObj<typeof DatePicker>;
 

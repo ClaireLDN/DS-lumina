@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { EmptyState } from './EmptyState';
 
 const meta: Meta<typeof EmptyState> = {
-  title: 'Navigation et retours/Empty state',
+  title: 'Retours/Empty state',
   component: EmptyState,
   tags: ['autodocs'],
   parameters: { layout: 'padded' },

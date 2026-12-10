@@ -1,7 +1,7 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Skeleton } from './Skeleton';
 
-const meta: Meta<typeof Skeleton> = { title: 'Navigation et retours/Skeleton', component: Skeleton, tags: ['autodocs'], parameters: { layout: 'padded' }, args: { type: 'card' }, argTypes: { type: { control: 'inline-radio', options: ['card', 'text'] } } };
+const meta: Meta<typeof Skeleton> = { title: 'Retours/Skeleton', component: Skeleton, tags: ['autodocs'], parameters: { layout: 'padded' }, args: { type: 'card' }, argTypes: { type: { control: 'inline-radio', options: ['card', 'text'] } } };
 export default meta;
 type Story = StoryObj<typeof Skeleton>;
 

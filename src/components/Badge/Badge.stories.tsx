@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Badge } from './Badge';
 
 const meta: Meta<typeof Badge> = {
-  title: 'Controls/Badge',
+  title: 'Affichage/Badge',
   component: Badge,
   tags: ['autodocs'],
   args: { children: 'Nouveau', tone: 'primary' },

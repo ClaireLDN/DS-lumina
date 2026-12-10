@@ -1,7 +1,7 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Spinner } from './Spinner';
 
-const meta: Meta<typeof Spinner> = { title: 'Navigation et retours/Spinner', component: Spinner, tags: ['autodocs'], args: { size: 'sm' }, argTypes: { size: { control: 'inline-radio', options: ['sm', 'md', 'lg'] } } };
+const meta: Meta<typeof Spinner> = { title: 'Retours/Spinner', component: Spinner, tags: ['autodocs'], args: { size: 'sm' }, argTypes: { size: { control: 'inline-radio', options: ['sm', 'md', 'lg'] } } };
 export default meta;
 type Story = StoryObj<typeof Spinner>;
 

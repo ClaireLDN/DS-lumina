@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Alert } from './Alert';
 
 const meta: Meta<typeof Alert> = {
-  title: 'Navigation et retours/Alert',
+  title: 'Retours/Alert',
   component: Alert,
   tags: ['autodocs'],
   parameters: { layout: 'padded' },

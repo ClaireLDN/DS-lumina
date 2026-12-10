@@ -1,7 +1,7 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { BottomBar } from './BottomBar';
 
-const meta: Meta<typeof BottomBar> = { title: 'Navigation et retours/Bottom bar', component: BottomBar, tags: ['autodocs'], parameters: { layout: 'padded' }, args: { active: 'accueil' }, argTypes: { active: { control: 'inline-radio', options: ['accueil', 'recherche', 'favoris', 'compte'] } } };
+const meta: Meta<typeof BottomBar> = { title: 'Navigation/Bottom bar', component: BottomBar, tags: ['autodocs'], parameters: { layout: 'padded' }, args: { active: 'accueil' }, argTypes: { active: { control: 'inline-radio', options: ['accueil', 'recherche', 'favoris', 'compte'] } } };
 export default meta;
 type Story = StoryObj<typeof BottomBar>;
 

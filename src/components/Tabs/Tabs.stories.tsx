@@ -3,7 +3,7 @@ import { TabItem, Tabs } from './Tabs';
 import { StateGrid } from '../../lib/StateGrid';
 
 const tabs = [{ id: 'profil', label: 'Profil' }, { id: 'favoris', label: 'Favoris' }, { id: 'alertes', label: 'Alertes' }];
-const meta: Meta<typeof Tabs> = { title: 'Navigation et retours/Tabs', component: Tabs, tags: ['autodocs'], parameters: { layout: 'padded' }, args: { tabs } };
+const meta: Meta<typeof Tabs> = { title: 'Navigation/Tabs', component: Tabs, tags: ['autodocs'], parameters: { layout: 'padded' }, args: { tabs } };
 export default meta;
 type Story = StoryObj<typeof Tabs>;
 

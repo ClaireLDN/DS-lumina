@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { SegmentedControl } from './SegmentedControl';
 
 const options = [{ value: 'acheter', label: 'Acheter' }, { value: 'louer', label: 'Louer' }];
-const meta: Meta<typeof SegmentedControl> = { title: 'Navigation et retours/Segmented control', component: SegmentedControl, tags: ['autodocs'], args: { options } };
+const meta: Meta<typeof SegmentedControl> = { title: 'Controls/Segmented control', component: SegmentedControl, tags: ['autodocs'], args: { options } };
 export default meta;
 type Story = StoryObj<typeof SegmentedControl>;
 
